@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI Resume Analyzer</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <div class="container">
+
+    <div class="top">
+      <h1>AI <span>Resume Analyzer</span></h1>
+
+      <p>
+        Upload your resume and get AI-powered ATS analysis,
+        skill detection and improvement suggestions.
+      </p>
+    </div>
+
+    <div class="upload-box">
+
+      <h2>Upload Resume</h2>
+
+      <input type="file" id="resumeUpload">
+
+      <br>
+
+      <button onclick="analyzeResume()">
+        Analyze Resume
+      </button>
+
+    </div>
+
+    <div class="results" id="results">
+
+      <div class="score-box">
+
+        <h2>ATS Score</h2>
+
+        <div class="score">
+          85%
+        </div>
+
+      </div>
+
+      <div class="score-box">
+
+        <h2>Detected Skills</h2>
+
+        <div class="skills">
+          <span>HTML</span>
+          <span>CSS</span>
+          <span>JavaScript</span>
+          <span>React</span>
+          <span>Node.js</span>
+          <span>GitHub</span>
+        </div>
+
+      </div>
+
+      <div class="suggestions">
+
+        <h2>AI Suggestions</h2>
+
+        <ul>
+          <li>Add more quantified achievements.</li>
+          <li>Improve project descriptions with impact.</li>
+          <li>Include GitHub and portfolio links.</li>
+          <li>Use stronger technical keywords.</li>
+          <li>Add certifications and internship experience.</li>
+        </ul>
+
+      </div>
+
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
